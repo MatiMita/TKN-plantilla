@@ -29,7 +29,7 @@
 
 
         <section class="modelos-hero">
-            <div class="modelos-hero__bg" style="background-image: url('assets/images/organizadas/modelocorregido.png');"></div>
+            <div id="modelos-hero-bg" class="modelos-hero__bg" style="background-image: url('assets/images/organizadas/modelocorregido.png');"></div>
         </section>
 
                 <style>
@@ -87,6 +87,30 @@
     <script src="assets/js/organik.js"></script>
     <!-- Translation System -->
     <script src="assets/js/translations.js"></script>
+    <!-- Modelo image switcher by language -->
+    <script>
+        (function () {
+            var IMG_ES = "assets/images/organizadas/modelocorregido.png";
+            var IMG_EN = "assets/images/organizadas/modeloingles.jpg";
+
+            function switchModeloImage(lang) {
+                var bg = document.getElementById('modelos-hero-bg');
+                if (!bg) return;
+                bg.style.backgroundImage = "url('" + (lang === 'en' ? IMG_EN : IMG_ES) + "')";
+            }
+
+            // Aplicar al cargar la página según el idioma guardado
+            document.addEventListener('DOMContentLoaded', function () {
+                var savedLang = localStorage.getItem('selectedLanguage') || 'es';
+                switchModeloImage(savedLang);
+            });
+
+            // Cambiar imagen cuando el sistema de traducciones cambia de idioma
+            document.addEventListener('languageChanged', function (e) {
+                switchModeloImage(e.detail.language);
+            });
+        })();
+    </script>
         <script>
             // Fallback: ensure preloader is hidden even if other scripts error
             document.addEventListener('DOMContentLoaded', function() {
