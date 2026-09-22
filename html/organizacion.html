@@ -1,4 +1,4 @@
-﻿<div class="organization-page">
+<div class="organization-page">
     <section class="organization-structure" id="organigrama">
         <div class="container">
             <div class="organization-section__head">
@@ -313,7 +313,31 @@
               <div class="organization-chart">
                 <div class="organization-diagram">
                   <div class="organization-diagram__inner">
-                    <img src="assets/images/organizadas/organigrama.jpg" alt="Organigrama estructural" class="organization-diagram__img" />
+                    <img id="organigrama-img" src="assets/images/organizadas/organigrama.jpg" alt="Organigrama estructural" class="organization-diagram__img" />
+                    <script>
+                      (function () {
+                        var IMGS = {
+                          es: 'assets/images/organizadas/organigrama.jpg',
+                          en: 'assets/images/organizadas/organigrama_ingles.jpg'
+                        };
+                        function updateOrgImg(lang) {
+                          var img = document.getElementById('organigrama-img');
+                          if (img && IMGS[lang]) {
+                            img.src = IMGS[lang];
+                            img.alt = lang === 'en' ? 'Organizational chart' : 'Organigrama estructural';
+                          }
+                        }
+                        // Aplica el idioma guardado al cargar
+                        document.addEventListener('DOMContentLoaded', function () {
+                          var saved = localStorage.getItem('selectedLanguage') || 'es';
+                          updateOrgImg(saved);
+                        });
+                        // Reacciona a cambios de idioma
+                        document.addEventListener('languageChanged', function (e) {
+                          updateOrgImg(e.detail.language);
+                        });
+                      })();
+                    </script>
                   </div>
                 </div>
               </div>
