@@ -11,7 +11,7 @@
     <link rel="stylesheet" href="assets/vendors/animate/animate.min.css" />
     <link rel="stylesheet" href="assets/vendors/fontawesome/css/all.min.css" />
     <link rel="stylesheet" href="assets/vendors/organik-icon/organik-icons.css" />
-    <link rel="stylesheet" href="assets/css/organik.css?v=8" />
+    <link rel="stylesheet" href="assets/css/organik.css?v=9" />
 </head>
 
 <body class="home-page">
