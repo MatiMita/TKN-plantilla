@@ -11,13 +11,13 @@
     <link rel="stylesheet" href="assets/vendors/animate/animate.min.css" />
     <link rel="stylesheet" href="assets/vendors/fontawesome/css/all.min.css" />
     <link rel="stylesheet" href="assets/vendors/organik-icon/organik-icons.css" />
-    <link rel="stylesheet" href="assets/css/organik.css?v=9" />
+    <link rel="stylesheet" href="assets/css/organik.css?v=14" />
 </head>
 
 <body class="home-page">
 
     <div class="preloader">
-        <img class="preloader__image" width="200" src="assets/images/organizadas/logofinal.png" alt="" />
+        <img class="preloader__image" width="240" src="logo_nuevo1.png" alt="" />
     </div>
 
     <div class="page-wrapper">
@@ -52,7 +52,7 @@
         <div class="mobile-nav__content">
             <span class="mobile-nav__close mobile-nav__toggler"><i class="organik-icon-close"></i></span>
             <div class="logo-box">
-                <a href="index.php" aria-label="logo image"><img src="assets/images/organizadas/logofinal.png" width="155" alt="" /></a>
+                <a href="index.php" aria-label="Inicio"><img src="logo_nuevo1.png" width="210" alt="TKN S.R.L. - Business Advisors" /></a>
             </div>
             <div class="mobile-nav__container"></div>
             <ul class="mobile-nav__contact list-unstyled">
